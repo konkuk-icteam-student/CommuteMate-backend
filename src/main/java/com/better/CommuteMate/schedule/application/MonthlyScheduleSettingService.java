@@ -32,7 +32,7 @@ import java.util.stream.Collectors;
 public class MonthlyScheduleSettingService {
 
     private static final List<CodeType> ACTIVE_STATUSES = List.of(CodeType.WS01, CodeType.WS02);
-    private static final LocalTime APPLY_START_TIME = LocalTime.of(19, 0);
+    private static final LocalTime APPLY_START_TIME = LocalTime.of(15, 0);
 
     private final WorkScheduleSettingRepository settingRepository;
     private final WorkSchedulesRepository scheduleRepository;
