@@ -89,7 +89,7 @@ public class WorkScheduleSettingService {
             LocalDateTime applyEndAt,
             String updatedBy
     ) {
-        LocalDateTime normalizedStartAt = applyStartAt.toLocalDate().atTime(19, 0);
+        LocalDateTime normalizedStartAt = applyStartAt.toLocalDate().atTime(13, 0);
         LocalDateTime normalizedEndAt = applyEndAt.toLocalDate().atTime(LocalTime.MAX);
 
         if (!normalizedStartAt.isBefore(normalizedEndAt)) {
